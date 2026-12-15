@@ -1,0 +1,16 @@
+# Exact versions used for the reported results (Python 3.15.0, macOS arm64 / Apple M1, 8 GB RAM)
+torch==2.15.0
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+jupyter==1.1.1
+jupyterlab==4.7.0
+nbconvert==7.18.0
+ipykernel==7.4.0
+# only for regenerating screenshots / the PDF report
+playwright==1.66.0
+Markdown==3.11.4
