@@ -1,0 +1,9 @@
+{
+  "best_C": 10.0,
+  "best_hgb": {
+    "learning_rate": 0.1,
+    "max_depth": null,
+    "min_samples_leaf": 200,
+    "l2_regularization": 1.0
+  }
+}
