@@ -1,0 +1,18 @@
+{
+  "selected_config": {
+    "lr": 0.01,
+    "weight_decay": 0.01,
+    "loss": "wbce",
+    "width": 128,
+    "n_blocks": 2,
+    "dropout": 0.2,
+    "batch_size": 4096,
+    "max_epochs": 30,
+    "patience": 6,
+    "focal_gamma": 2.0,
+    "residual": true,
+    "scheduler": "cosine",
+    "class_weighting": true
+  },
+  "threshold_seed42": 0.940733901113271
+}
