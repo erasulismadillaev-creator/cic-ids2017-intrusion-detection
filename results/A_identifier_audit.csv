@@ -1,0 +1,7 @@
+column,rule,share of ATTACK flows,share of BENIGN flows
+Source IP,== 172.16.0.1,0.9964,0.0016
+Destination IP,== 192.168.10.50,0.9964,0.0125
+Destination Port,== 80,0.6872,0.1037
+Destination Port,== 21,0.0147,0.0023
+Destination Port,== 22,0.011,0.0048
+Destination Port,== 8080,0.0025,0.0006

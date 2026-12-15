@@ -1,0 +1,15 @@
+,value
+labelled flows (rows),2830743
+flow feature columns,78
+NaN cells,1358
++Inf cells,4376
+-Inf cells,0
+constant columns (1 unique value),8
+"near-constant columns (top value > 99 %, not constant)",4
+identical duplicate columns,1
+duplicate records (all columns incl. IDs & time),203
+duplicate flow-feature vectors,596546
+duplicate feature vector + same label,596276
+feature vectors with conflicting labels,270
+rows carrying a conflicting vector,82865
+rows with negative values in a count/time feature,2926

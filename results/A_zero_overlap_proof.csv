@@ -1,0 +1,7 @@
+pair,shared groups (time windows),shared sessions
+train ∩ val,0,0
+train ∩ test,0,0
+train ∩ s1,0,0
+val ∩ test,0,0
+val ∩ s1,0,0
+test ∩ s1,0,0

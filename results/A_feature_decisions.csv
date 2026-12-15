@@ -1,0 +1,85 @@
+column,type,decision,reason,univariate AUC (train)
+Flow ID,identifier,dropped,"identifies where/when (host, service, time), not behaviour; used only for grouping / error analysis",
+Source IP,identifier,dropped,"identifies where/when (host, service, time), not behaviour; used only for grouping / error analysis",
+Source Port,identifier,dropped,"identifies where/when (host, service, time), not behaviour; used only for grouping / error analysis",
+Destination IP,identifier,dropped,"identifies where/when (host, service, time), not behaviour; used only for grouping / error analysis",
+Destination Port,identifier,dropped,"identifies where/when (host, service, time), not behaviour; used only for grouping / error analysis",
+Timestamp,identifier,dropped,"identifies where/when (host, service, time), not behaviour; used only for grouping / error analysis",
+Protocol,flow feature,kept (one-hot),transport protocol (TCP/UDP/other) - categorical,0.7439293728021672
+Flow Duration,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8670373521574992
+Total Fwd Packets,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7556438782640497
+Total Backward Packets,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.735736355851547
+Total Length of Fwd Packets,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.6879898741462701
+Total Length of Bwd Packets,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8253741241339092
+Fwd Packet Length Max,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7133868553976903
+Fwd Packet Length Min,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7843112571968613
+Fwd Packet Length Mean,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.6402889193887944
+Fwd Packet Length Std,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7882872894998147
+Bwd Packet Length Max,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8568693619173617
+Bwd Packet Length Min,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7850913875005087
+Bwd Packet Length Mean,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8492892148515581
+Bwd Packet Length Std,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9083815167640474
+Flow Bytes/s,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7502621162868847
+Flow Packets/s,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9076799091648373
+Flow IAT Mean,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9062229937405497
+Flow IAT Std,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9145505714689526
+Flow IAT Max,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9195878755701743
+Flow IAT Min,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7039533792470719
+Fwd IAT Total,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.886983549798442
+Fwd IAT Mean,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9271444516552686
+Fwd IAT Std,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9255063274292414
+Fwd IAT Max,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9407026901595945
+Fwd IAT Min,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5239504712982119
+Bwd IAT Total,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7481748054859372
+Bwd IAT Mean,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7652600096836821
+Bwd IAT Std,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7979397484680659
+Bwd IAT Max,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.772998793350156
+Bwd IAT Min,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7144708186628056
+Fwd PSH Flags,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5109991431904211
+Bwd PSH Flags,flow feature,dropped,constant on train (zero variance),0.5
+Fwd URG Flags,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5000073839489358
+Bwd URG Flags,flow feature,dropped,constant on train (zero variance),0.5
+Fwd Header Length,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7845124608401047
+Bwd Header Length,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7651629709301931
+Fwd Packets/s,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9079473461402588
+Bwd Packets/s,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8513844525493505
+Min Packet Length,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7907599283865228
+Max Packet Length,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8652237616014617
+Packet Length Mean,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.849744896480308
+Packet Length Std,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8732853137116102
+Packet Length Variance,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8732853144976573
+FIN Flag Count,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.6552517283638362
+SYN Flag Count,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5109991431904211
+RST Flag Count,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5001575242439656
+PSH Flag Count,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5826302943719204
+ACK Flag Count,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.6705458072339657
+URG Flag Count,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5392907326632839
+CWE Flag Count,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5000073839489358
+ECE Flag Count,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5001583446827363
+Down/Up Ratio,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.6237521178485395
+Average Packet Size,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8494713550894938
+Avg Fwd Segment Size,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.6402889193887944
+Avg Bwd Segment Size,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8492892148515581
+Fwd Header Length.1,flow feature,dropped,exact duplicate of 'Fwd Header Length',0.7845124608401047
+Fwd Avg Bytes/Bulk,flow feature,dropped,constant on train (zero variance),0.5
+Fwd Avg Packets/Bulk,flow feature,dropped,constant on train (zero variance),0.5
+Fwd Avg Bulk Rate,flow feature,dropped,constant on train (zero variance),0.5
+Bwd Avg Bytes/Bulk,flow feature,dropped,constant on train (zero variance),0.5
+Bwd Avg Packets/Bulk,flow feature,dropped,constant on train (zero variance),0.5
+Bwd Avg Bulk Rate,flow feature,dropped,constant on train (zero variance),0.5
+Subflow Fwd Packets,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7556438782640497
+Subflow Fwd Bytes,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.6879898741462701
+Subflow Bwd Packets,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.735736355851547
+Subflow Bwd Bytes,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.8253741241339092
+Init_Win_bytes_forward,flow feature,dropped,"TCP-stack / host fingerprint (attack-specific modal value, see fingerprint audit)",0.5860172733551359
+Init_Win_bytes_backward,flow feature,dropped,"TCP-stack / host fingerprint (attack-specific modal value, see fingerprint audit)",0.720548955423155
+act_data_pkt_fwd,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5927631754338678
+min_seg_size_forward,flow feature,dropped,"TCP-stack / host fingerprint (attack-specific modal value, see fingerprint audit)",0.521049299790803
+Active Mean,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7551084912783097
+Active Std,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5490868529124199
+Active Max,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.754849989981891
+Active Min,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.7548555817621633
+Idle Mean,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.906967679464267
+Idle Std,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.5352700892412319
+Idle Max,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9074097827087282
+Idle Min,flow feature,kept,behavioural packet-count / size / timing / flag statistic,0.9052576872227396

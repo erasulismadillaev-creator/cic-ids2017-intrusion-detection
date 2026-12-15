@@ -1,0 +1,17 @@
+Label,raw,duplicates removed,conflicting removed,clean
+BENIGN,2273097,375135,270,1897692
+DoS Hulk,231073,58224,134,172715
+PortScan,158930,156972,107,1851
+DDoS,128027,11,3,128013
+DoS GoldenEye,10293,7,0,10286
+FTP-Patator,7938,2005,0,5933
+SSH-Patator,5897,2678,0,3219
+DoS slowloris,5796,411,2,5383
+DoS Slowhttptest,5499,271,0,5228
+Bot,1966,525,24,1417
+Web Attack - Brute Force,1507,37,0,1470
+Web Attack - XSS,652,0,0,652
+Infiltration,36,0,0,36
+Web Attack - Sql Injection,21,0,0,21
+Heartbleed,11,0,0,11
+TOTAL,2830743,596276,540,2233927

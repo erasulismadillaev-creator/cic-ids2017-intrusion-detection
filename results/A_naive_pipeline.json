@@ -1,0 +1,8 @@
+{
+ "PR-AUC": 0.9998408416609019,
+ "ROC-AUC": 0.9999584002189285,
+ "errors": 247.0,
+ "test flows": 254767.0,
+ "test rows whose exact feature vector is also in train": 23920.0,
+ "fit time (s)": 13.9
+}
