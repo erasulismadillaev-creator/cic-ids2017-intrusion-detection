@@ -1,0 +1,8 @@
+,,Flow Duration,Total Fwd Packets,Total Backward Packets,Fwd Packet Length Max,Bwd Packet Length Mean,Flow IAT Mean,Fwd Header Length
+Infiltration,missed by HGB,6.161715e+07,17.0,17.5,760.0,9.764706,1.4663045e+07,346.0
+Infiltration,detected by HGB,8.450163e+07,22.5,22.5,943.0,6.0,1.9022238e+06,450.0
+Bot,missed by HGB,25.0,1.0,1.0,6.0,6.0,25.0,20.0
+Bot,detected by HGB,92240.5,4.0,3.0,195.0,44.666668,13512.916,92.0
+DoS slowloris,missed by HGB,538950.0,4.0,2.0,231.0,0.0,107790.0,136.0
+DoS slowloris,detected by HGB,9.999937e+07,3.0,2.0,8.0,0.0,6.4157785e+06,120.0
+BENIGN (train),median,50144.0,2.0,2.0,44.0,99.0,20689.0,64.0

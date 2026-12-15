@@ -1,0 +1,13 @@
+{
+ "test attacks with same-type train flows within k min (%)": {
+  "1": 38.7,
+  "2": 99.6,
+  "5": 100.0
+ },
+ "borderline test attacks": 54,
+ "mean recall without borderline flows": {
+  "HGB": 0.9581,
+  "MLP": 0.9572
+ },
+ "S1 DDoS missed by both / missed by either (seed 42)": 0.989
+}

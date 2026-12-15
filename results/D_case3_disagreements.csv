@@ -1,0 +1,9 @@
+Label,HGB-only alarms,MLP-only alarms
+BENIGN,324,253
+Bot,40,0
+DoS GoldenEye,29,176
+DoS Hulk,130,26
+DoS Slowhttptest,6,195
+DoS slowloris,1,71
+Infiltration,2,0
+Web Attack - XSS,1,0
