@@ -42,7 +42,8 @@ results/     all tables as CSV / JSON (per-seed metrics, grids, split audit, shi
 figures/     all plots used in the report
 screenshots/ screenshots of every key notebook cell + JupyterLab (captured on our machine)
 models/      fitted preprocessor, LogReg / HGB (seed 42), MLP checkpoints (3 seeds)
-tools/       make_screenshots.py, build_report_pdf.py
+tools/       make_screenshots.py, build_report_pdf.py, audit_limitations.py
+run_in_colab.ipynb  one-click run of notebooks 01-04 in Google Colab, with timing
 report/      PDF version of REPORT.md
 ```
 
@@ -58,6 +59,12 @@ pip install -r requirements.txt
 cd notebooks
 for nb in 01 02 03 04; do jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 ${nb}_*.ipynb; done
 ```
+
+### In Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/erasulismadillaev-creator/cic-ids2017-intrusion-detection/blob/main/run_in_colab.ipynb)
+
+Put the 8 CSV files (or a zip of the `TrafficLabelling` folder) into a Google Drive folder `cicids2017`, then open [`run_in_colab.ipynb`](run_in_colab.ipynb) and choose `Runtime → Run all`. It clones this repository, copies the data, runs notebooks 01 → 04, prints the time of every step, and saves the executed notebooks to Drive. Expect ≈ 2.5–3.5 h on the free Colab CPU runtime (2 vCPU); a GPU is not used. Library versions differ from the Mac run, so numbers can differ slightly.
 
 **Hardware used:** Apple M1 (8 cores), 8 GB RAM, CPU only. The full dataset is used and takes 2.7 GB in memory.
 **Runtime:** ≈ 60 min in total (01: 3.5 min, 02: 18 min, 03: 36 min, 04: 3.5 min).
