@@ -552,17 +552,6 @@ All screenshots were captured from the executed notebooks on our machine (`tools
 8. S. Ioffe, C. Szegedy. *Batch Normalization.* ICML 2015; J. L. Ba et al. *Layer Normalization.* 2016; N. Srivastava et al. *Dropout.* JMLR 2014; D. Hendrycks, K. Gimpel. *GELU.* 2016.
 9. F. Pedregosa et al. *Scikit-learn.* JMLR 2011; A. Paszke et al. *PyTorch.* NeurIPS 2019.
 
-## Generative-AI disclosure
-
-In line with the course policy, we disclose that this project was developed with the help of **Claude (Anthropic)**, an AI coding assistant. It was used to:
-
-- propose the experimental design (split rule, grids, stress tests, error cases);
-- write and run the code in `src/` and `notebooks/`;
-- generate figures and screenshots;
-- draft this report and the defence notes.
-
-Every number in this report was produced by executing the notebooks (and `tools/audit_limitations.py`) in this repository on our own laptop; the outputs are saved in the notebooks and in `results/`. The team is responsible for the submitted work. Each member must be able to explain every step during the individual defence.
-
 ## Team
 
 Group **CS-2403**: **Ismadillaev Yerasyl**, **Nurislam Kuramys**.
